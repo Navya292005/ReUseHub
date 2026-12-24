@@ -45,11 +45,11 @@ function ItemDetails() {
       }
 
       const [availableResponse, myItemsResponse] = await Promise.all([
-        fetch('http://localhost:8080/api/items/available', {
+        fetch('https://reusehub-production.up.railway.app/api/items/available', {
           headers
         }),
 
-        fetch('http://localhost:8080/api/items/my-items', {
+        fetch('https://reusehub-production.up.railway.app/api/items/my-items', {
           headers
         })
       ])
@@ -114,7 +114,7 @@ function ItemDetails() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/requests/item/${item.id}`,
+        `https://reusehub-production.up.railway.app/api/requests/item/${item.id}`,
         {
           method: 'POST',
           headers: {

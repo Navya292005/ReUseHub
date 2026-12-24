@@ -41,7 +41,7 @@ function MyItems() {
       setError('')
 
       const response = await fetch(
-        'http://localhost:8080/api/items/my-items',
+        'https://reusehub-production.up.railway.app/api/items/my-items',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -92,7 +92,7 @@ function MyItems() {
       setError('')
 
       const response = await fetch(
-        `http://localhost:8080/api/items/${itemId}`,
+        `https://reusehub-production.up.railway.app/api/items/${itemId}`,
         {
           method: 'PUT',
           headers: {
@@ -132,7 +132,7 @@ function MyItems() {
       setError('')
 
       const response = await fetch(
-        `http://localhost:8080/api/items/${itemId}`,
+        `https://reusehub-production.up.railway.app/api/items/${itemId}`,
         {
           method: 'DELETE',
           headers: {

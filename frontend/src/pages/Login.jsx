@@ -1,3 +1,4 @@
+
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Login.css'
@@ -28,7 +29,7 @@ function Login() {
 
     try {
       const response = await fetch(
-        'http://localhost:8080/api/auth/login',
+        'https://reusehub-production.up.railway.app/api/auth/login',
         {
           method: 'POST',
           headers: {

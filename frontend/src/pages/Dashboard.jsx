@@ -31,7 +31,7 @@ function Dashboard() {
       }
 
       const myItemsResponse = await fetch(
-        'http://localhost:8080/api/items/my-items',
+        'https://reusehub-production.up.railway.app/api/items/my-items',
         { headers: authHeaders }
       )
 
@@ -43,7 +43,7 @@ function Dashboard() {
       setMyItems(myItemsData)
 
       const availableResponse = await fetch(
-        'http://localhost:8080/api/items/available',
+        'https://reusehub-production.up.railway.app/api/items/available',
         { headers: authHeaders }
       )
 
@@ -55,7 +55,7 @@ function Dashboard() {
       setAvailableItems(availableData.length)
 
       const receivedResponse = await fetch(
-        'http://localhost:8080/api/requests/owner',
+        'https://reusehub-production.up.railway.app/api/requests/owner',
         { headers: authHeaders }
       )
 
@@ -67,7 +67,7 @@ function Dashboard() {
       setReceivedRequests(receivedData)
 
       const myRequestsResponse = await fetch(
-        'http://localhost:8080/api/requests/requester',
+        'https://reusehub-production.up.railway.app/api/requests/requester',
         { headers: authHeaders }
       )
 

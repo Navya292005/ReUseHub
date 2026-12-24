@@ -38,7 +38,7 @@ function AddItem() {
       setLoading(true)
 
       const response = await fetch(
-        'http://localhost:8080/api/items/add',
+        'https://reusehub-production.up.railway.app/api/items/add',
         {
           method: 'POST',
           headers: {

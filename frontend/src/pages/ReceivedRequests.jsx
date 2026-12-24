@@ -32,7 +32,7 @@ function ReceivedRequests() {
       setError('')
 
       const response = await fetch(
-        'http://localhost:8080/api/requests/owner',
+        'https://reusehub-production.up.railway.app/api/requests/owner',
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -60,7 +60,7 @@ function ReceivedRequests() {
       setProcessingId(requestId)
 
       const response = await fetch(
-        `http://localhost:8080/api/requests/${requestId}/${action}`,
+        `https://reusehub-production.up.railway.app/api/requests/${requestId}/${action}`,
         {
           method: 'PUT',
           headers: {

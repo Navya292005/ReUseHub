@@ -30,7 +30,7 @@ function MyRequests() {
       setError('')
 
       const response = await fetch(
-        'http://localhost:8080/api/requests/requester',
+        'https://reusehub-production.up.railway.app/api/requests/requester',
         {
           headers: {
             Authorization: `Bearer ${token}`

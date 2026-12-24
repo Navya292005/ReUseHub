@@ -43,7 +43,7 @@ function BrowseItems() {
       setError('')
 
       const response = await fetch(
-        'http://localhost:8080/api/items/available',
+        'https://reusehub-production.up.railway.app/api/items/available',
         { headers: authHeaders }
       )
 
@@ -89,7 +89,7 @@ function BrowseItems() {
 
     try {
       const response = await fetch(
-        `http://localhost:8080/api/requests/item/${item.id}`,
+        `https://reusehub-production.up.railway.app/api/requests/item/${item.id}`,
         {
           method: 'POST',
           headers: authHeaders
